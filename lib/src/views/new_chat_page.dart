@@ -215,7 +215,7 @@ class _NewChatPageState extends State<NewChatPage> {
                           decoration: InputDecoration(
                             labelText: 'Group Name',
                             errorText: _groupNameError ? 'Please add group name' : null,
-                            border: OutlineInputBorder(),
+                            border: const OutlineInputBorder(),
                             focusedBorder: OutlineInputBorder(
                               borderSide: BorderSide(color: _groupNameError ? Colors.red : Colors.blue),
                             ),

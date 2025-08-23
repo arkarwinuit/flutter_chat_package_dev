@@ -92,7 +92,7 @@ class LocalNotificationService {
     );
 
     // iOS specific notification details
-    final DarwinNotificationDetails iosDetails = DarwinNotificationDetails(
+    final DarwinNotificationDetails iosDetails = const DarwinNotificationDetails(
       presentAlert: true,
       presentBadge: true,
       presentSound: true,

@@ -394,7 +394,7 @@ class _ConversationPageState extends State<ConversationPage> {
                             color: Colors.white,
                             borderRadius: BorderRadius.circular(12.0),
                             boxShadow: [
-                              BoxShadow(
+                              const BoxShadow(
                                 color: Colors.black12,
                                 blurRadius: 4.0,
                               ),
@@ -419,9 +419,9 @@ class _ConversationPageState extends State<ConversationPage> {
                         color: Theme.of(context).primaryColor,
                         borderRadius: BorderRadius.circular(16.0),
                       ),
-                      child: Row(
+                      child: const Row(
                         mainAxisSize: MainAxisSize.min,
-                        children: const [
+                        children: [
                           SizedBox(
                             width: 18,
                             height: 18,

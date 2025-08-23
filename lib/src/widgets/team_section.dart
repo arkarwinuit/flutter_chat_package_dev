@@ -97,7 +97,7 @@ class TeamSection extends StatelessWidget {
                           mainAxisAlignment: MainAxisAlignment.center,
                           crossAxisAlignment: CrossAxisAlignment.center,
                           children: [
-                            Icon(
+                            const Icon(
                               Icons.group,
                               color: Colors.white,
                               size: 28,
@@ -106,7 +106,7 @@ class TeamSection extends StatelessWidget {
                             Text(
                               team['teamName'] ?? 'No Name',
                               textAlign: TextAlign.center,
-                              style: TextStyle(
+                              style: const TextStyle(
                                 fontWeight: FontWeight.w600,
                                 color: Colors.white,
                                 fontSize: 14,
@@ -120,7 +120,7 @@ class TeamSection extends StatelessWidget {
                               child: Text(
                                 '$members ${members == 1 ? 'member' : 'members'}',
                                 textAlign: TextAlign.center,
-                                style: TextStyle(
+                                style: const TextStyle(
                                   color: Colors.white,
                                   fontSize: 10,
                                   fontWeight: FontWeight.w500,

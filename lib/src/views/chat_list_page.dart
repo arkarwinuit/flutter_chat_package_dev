@@ -93,7 +93,7 @@ class _ChatListPageState extends State<ChatListPage> {
             ),
             actions: [
               // Add connection status indicator to the app bar
-              Padding(
+              const Padding(
                 padding: EdgeInsets.only(right: 8.0),
                 child: ConnectionStatusIndicator(),
               ),
@@ -216,12 +216,12 @@ class _ChatListPageState extends State<ChatListPage> {
               builder: (context) => 
                 ChangeNotifierProvider.value(
                   value: chatProvider,
-                  child: NewChatPage(),
+                  child: const NewChatPage(),
                 ),
             ),
           );
         },
-        child: Icon(Icons.add),
+        child: const Icon(Icons.add),
       ),
     ));
   }
