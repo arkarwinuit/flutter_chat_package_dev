@@ -4,11 +4,17 @@ import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:provider/provider.dart';
 
 class LocalNotificationService {
-  static final FlutterLocalNotificationsPlugin flutterLocalNotificationsPlugin =
-      FlutterLocalNotificationsPlugin();
+  static FlutterLocalNotificationsPlugin flutterLocalNotificationsPlugin = FlutterLocalNotificationsPlugin();
   static final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
   static bool _initialized = false;
   static BuildContext? _context;
+
+  /// Resets the service to its initial state for testing purposes
+  static void resetForTesting() {
+    _initialized = false;
+    _context = null;
+    flutterLocalNotificationsPlugin = FlutterLocalNotificationsPlugin();
+  }
 
   /// Initialize the notification service (call this first in main.dart)
   static Future<void> initialize() async {

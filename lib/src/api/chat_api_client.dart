@@ -22,6 +22,7 @@ class ChatApiClient {
   static TokenRefreshHandler? _onTokenRefresh;
   static String get appId => _appId ?? '';
   static String get subAppId => _subAppId ?? '';
+  static ChatApiClient instance = ChatApiClient();
 
   /// Initialize once at app start
   static void init({
@@ -41,12 +42,12 @@ class ChatApiClient {
   }
 
   /// Public method to call API
-  static Future<Map<String, dynamic>> chatRequest(
+  Future<Map<String, dynamic>> chatRequest(
     String method,
     String endpoint, {
     dynamic body,
   }) async {
-    if (_baseUrl == null || _accessToken == null) {
+    if (_baseUrl == null || _accessToken == null || _baseUrl == '' || _accessToken == '') {
       throw Exception("ChatClient not initialized. Call ChatClient.init() first.");
     }
 
